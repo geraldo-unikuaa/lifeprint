@@ -1,7 +1,7 @@
-# LifePrint 🌱
+# Lifecycle 🌱
 Every product has a footprint. Its story should be measurable.
 
-LifePrint is an independent, noncommercial open-science starter project investigating consumer product longevity, repair, reuse and waste. LifePrint is a **provisional name**; trademarks and domains have not been cleared. No affiliation with Tokens4Humanity is implied.
+Lifecycle is an independent, noncommercial open-science starter project investigating consumer product longevity, repair, reuse and waste. Lifecycle is a **provisional name**; trademarks and domains have not been cleared. No affiliation with Tokens4Humanity is implied.
 
 ## Status
 Private Firebase test workspace v0.2: **https://lifeprint-unikuaa.web.app/**. The public app shell is hosted on Firebase; records are accessible only to the verified owner account. Firebase email-link sign-in is enabled; Google OAuth provider setup is not complete.

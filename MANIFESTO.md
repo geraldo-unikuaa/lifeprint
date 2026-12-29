@@ -1,4 +1,4 @@
-# LifePrint manifesto
+# Lifecycle manifesto
 Manufacturers influence how long products can last. Consumers influence how long products actually last. Both influence what humanity leaves behind.
 
 We will measure product histories rather than label companies as good or evil. We welcome repairers, households, scientists, designers and manufacturers. Participation should make evidence stronger and products last longer.

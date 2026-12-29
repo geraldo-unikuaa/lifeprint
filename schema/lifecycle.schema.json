@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "urn:lifeprint:lifecycle:0.2.0",
-  "title": "LifePrint lifecycle event",
+  "title": "Lifecycle lifecycle event",
   "type": "object",
   "additionalProperties": false,
   "required": [
