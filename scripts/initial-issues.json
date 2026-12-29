@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Review pilot protocols and preregister endpoints",
+    "body": "## Goal\nPublish separate smartphone and packaging protocols, sampling frames, exclusions and target precision; obtain two reviewer comments.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Review canonical lifecycle schema v0.1",
+    "body": "## Goal\nAdd schema validation with asserted date formats and negative fixtures; document versioning and migration rules.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Model device identity across owners",
+    "body": "## Goal\nDesign ownership-spell entities and pseudonymous transfer linkage; prove transfers do not count as device failure.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Support uncertain and interval acquisition dates",
+    "body": "## Goal\nSpecify precision and bounds; demonstrate unknown dates never silently become exact dates.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Audit Open Food Facts licensing and access",
+    "body": "## Goal\nRecord official license, attribution, share-alike/database obligations, API limits and pilot fields; do not ingest until reviewed.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Audit EPREL access and pilot coverage",
+    "body": "## Goal\nDocument permitted access, product categories, export terms and a reproducible retrieval plan.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Evaluate brand audit sampling methodology",
+    "body": "## Goal\nReview Break Free From Plastic protocols and reuse permissions; document why brand counts cannot imply global waste shares.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Review repairability evidence sources",
+    "body": "## Goal\nAssess iFixit and manufacturer documentation rights, scope and scoring comparability; record claim-level locators.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Design brand and parent-company provenance",
+    "body": "## Goal\nPropose effective-dated ownership relationships with source evidence; handle disputed or unknown attribution.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Implement Kaplan\u2013Meier reference analysis",
+    "body": "## Goal\nAdd risk sets, ties, right censoring, confidence intervals and median-not-reached tests against trusted reference results.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Design competing-risk and delayed-entry analysis",
+    "body": "## Goal\nSpecify endpoints, left truncation and loss-to-follow-up sensitivity; review with a survival-analysis specialist.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Define waste audit functional units",
+    "body": "## Goal\nSpecify item/mass measurements per household-week, sampling and destination uncertainty; keep collection distinct from recycling.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Review corporate index weights and coverage gate",
+    "body": "## Goal\nPublish indicator definitions, normalization and weight sensitivity; keep real scores disabled until evidence review.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Design consent and participant privacy workflow",
+    "body": "## Goal\nDocument ethics review, controller, age policy, retention and withdrawal; privacy reviewer signs off before collection.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Design evidence redaction and storage",
+    "body": "## Goal\nSpecify receipt/EXIF redaction, restricted storage and deletion tests; prohibit raw evidence in public Git.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Implement moderation and anti-gaming plan",
+    "body": "## Goal\nDefine server-side duplicate/idempotency controls, caps, reviewer independence and appeal workflow before points launch.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Improve accessible mobile demo",
+    "body": "## Goal\nTest keyboard navigation, screen readers, contrast and narrow screens; fix findings with recorded verification.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Choose production stack and database design",
+    "body": "## Goal\nWrite an architecture decision comparing proposed Next.js/PostgreSQL with pilot requirements, costs and privacy controls.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Prepare verified hosting deployment",
+    "body": "## Goal\nSelect host, document deployment and rollback, verify public URL and synthetic labels; do not describe app as live before check.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  },
+  {
+    "title": "Establish scientific governance and correction process",
+    "body": "## Goal\nRecruit independent reviewers, publish conflict disclosures and private reporting contact; test a factual correction workflow.\n\n## Acceptance criteria\n- [ ] Deliver the scoped artifact or implementation described above.\n- [ ] Document evidence, assumptions and validation.\n- [ ] Obtain maintainer review before enabling production behavior."
+  }
+]

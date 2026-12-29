@@ -1,0 +1,23 @@
+[
+  {
+    "schema_version": "0.1.0",
+    "event_id": "synthetic-event-1",
+    "product_id": "synthetic-product-1",
+    "brand": "Example Loop",
+    "model": "Demo Phone",
+    "category": "smartphone",
+    "event_type": "register",
+    "occurred_on": "2020-01-01",
+    "acquired_on": "2020-01-01",
+    "synthetic": true,
+    "review_status": "unreviewed",
+    "destination": null,
+    "evidence": {
+      "kind": "synthetic",
+      "source_id": null,
+      "locator": null,
+      "retrieved_on": null,
+      "uncertainty": "Fictional fixture; no real-world evidence."
+    }
+  }
+]

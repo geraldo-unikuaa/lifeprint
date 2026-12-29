@@ -1,0 +1,4 @@
+# Governance v0.1
+The repository owner is the initial maintainer. This is an early community project, not an established foundation. Maintainers decide routine software changes through reviewed pull requests. Research findings require documented independent review before publication; until reviewers exist, findings remain unpublished.
+
+Methodology changes use a public proposal describing alternatives, uncertainty and conflicts, with at least 14 days for discussion before adoption. Publish the decision and dissent. Emergency privacy fixes may be immediate with a subsequent public explanation that preserves confidentiality. Funders and company representatives disclose interests and have no purchased editorial control. The owner appoints additional maintainers through a public record; revisit governance after the pilot.

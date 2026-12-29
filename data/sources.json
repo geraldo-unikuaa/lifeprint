@@ -1,0 +1,122 @@
+[
+  {
+    "id": "open-food-facts",
+    "name": "Open Food Facts",
+    "url": "https://world.openfoodfacts.org/",
+    "candidate_use": "Product and packaging metadata",
+    "status": "candidate-not-ingested",
+    "license": "unreviewed",
+    "access_terms": "unreviewed",
+    "retrieved_at": null,
+    "version": null,
+    "limitations": "Coverage, API availability and redistribution rights must be verified before ingestion."
+  },
+  {
+    "id": "open-products-facts",
+    "name": "Open Products Facts",
+    "url": "https://world.openproductsfacts.org/",
+    "candidate_use": "General product metadata",
+    "status": "candidate-not-ingested",
+    "license": "unreviewed",
+    "access_terms": "unreviewed",
+    "retrieved_at": null,
+    "version": null,
+    "limitations": "Coverage, API availability and redistribution rights must be verified before ingestion."
+  },
+  {
+    "id": "eprel",
+    "name": "EU EPREL",
+    "url": "https://eprel.ec.europa.eu/",
+    "candidate_use": "Product specifications",
+    "status": "candidate-not-ingested",
+    "license": "unreviewed",
+    "access_terms": "unreviewed",
+    "retrieved_at": null,
+    "version": null,
+    "limitations": "Coverage, API availability and redistribution rights must be verified before ingestion."
+  },
+  {
+    "id": "bffp",
+    "name": "Break Free From Plastic",
+    "url": "https://brandaudit.breakfreefromplastic.org/",
+    "candidate_use": "Brand audit protocols",
+    "status": "candidate-not-ingested",
+    "license": "unreviewed",
+    "access_terms": "unreviewed",
+    "retrieved_at": null,
+    "version": null,
+    "limitations": "Coverage, API availability and redistribution rights must be verified before ingestion."
+  },
+  {
+    "id": "ifixit",
+    "name": "iFixit",
+    "url": "https://www.ifixit.com/",
+    "candidate_use": "Repair documentation",
+    "status": "candidate-not-ingested",
+    "license": "unreviewed",
+    "access_terms": "unreviewed",
+    "retrieved_at": null,
+    "version": null,
+    "limitations": "Coverage, API availability and redistribution rights must be verified before ingestion."
+  },
+  {
+    "id": "ewaste",
+    "name": "Global E-waste Monitor",
+    "url": "https://ewastemonitor.info/",
+    "candidate_use": "Aggregate e-waste context",
+    "status": "candidate-not-ingested",
+    "license": "unreviewed",
+    "access_terms": "unreviewed",
+    "retrieved_at": null,
+    "version": null,
+    "limitations": "Coverage, API availability and redistribution rights must be verified before ingestion."
+  },
+  {
+    "id": "epa",
+    "name": "US EPA",
+    "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling",
+    "candidate_use": "Waste statistics",
+    "status": "candidate-not-ingested",
+    "license": "unreviewed",
+    "access_terms": "unreviewed",
+    "retrieved_at": null,
+    "version": null,
+    "limitations": "Coverage, API availability and redistribution rights must be verified before ingestion."
+  },
+  {
+    "id": "openlca",
+    "name": "openLCA",
+    "url": "https://www.openlca.org/",
+    "candidate_use": "LCA tooling; dataset licenses differ",
+    "status": "candidate-not-ingested",
+    "license": "unreviewed",
+    "access_terms": "unreviewed",
+    "retrieved_at": null,
+    "version": null,
+    "limitations": "Coverage, API availability and redistribution rights must be verified before ingestion."
+  },
+  {
+    "id": "edgar",
+    "name": "SEC EDGAR",
+    "url": "https://www.sec.gov/edgar/search/",
+    "candidate_use": "Company disclosures",
+    "status": "candidate-not-ingested",
+    "license": "unreviewed",
+    "access_terms": "unreviewed",
+    "retrieved_at": null,
+    "version": null,
+    "limitations": "Coverage, API availability and redistribution rights must be verified before ingestion."
+  },
+  {
+    "id": "wikidata",
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/",
+    "candidate_use": "Brand ownership relationships",
+    "status": "candidate-not-ingested",
+    "license": "unreviewed",
+    "access_terms": "unreviewed",
+    "retrieved_at": null,
+    "version": null,
+    "limitations": "Coverage, API availability and redistribution rights must be verified before ingestion."
+  }
+]
