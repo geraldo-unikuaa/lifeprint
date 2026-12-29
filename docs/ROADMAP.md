@@ -1,6 +1,6 @@
 # Initial actionable issues
 
-These are local issue specifications until published to GitHub.
+Published as [GitHub issues #1–#20](https://github.com/geraldo-unikuaa/lifeprint/issues). Each issue includes acceptance criteria.
 
 ## 1. Review pilot protocols and preregister endpoints
 
