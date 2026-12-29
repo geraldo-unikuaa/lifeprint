@@ -4,3 +4,7 @@ __pycache__/
 .env.*
 node_modules/
 private-data/
+
+.firebase/
+*-debug.log
+*-debug.*.log

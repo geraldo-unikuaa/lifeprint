@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function owner(uid) { return request.auth != null && request.auth.uid == uid && request.auth.token.email == 'geraldo@unikuaa.com' && request.auth.token.email_verified == true; }
+  function dateString(s) {
+   let parts = s.split('-');
+   return s is string && s.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$') && s >= '1900-01-01' && timestamp.date(int(parts[0]),int(parts[1]),int(parts[2])) <= request.time;
+  }
+  function event(e) { return e is map && e.keys().hasAll(['id','type','date','destination','note']) && e.keys().hasOnly(['id','type','date','destination','note']) && e.id is string && e.id.size() > 0 && e.id.size() <= 80 && e.type in ['register','maintain','continued_use','transfer','dispose'] && dateString(e.date) && e.note is string && e.note.size() <= 500 && (e.type == 'dispose' ? e.destination in ['reuse','recycling_collection','landfill','unknown'] : e.destination == null); }
+  function product(d,id) { return d.keys().hasAll(['schemaVersion','productId','brand','model','category','acquiredOn','dataKind','archived','events','createdAt','updatedAt']) && d.keys().hasOnly(['schemaVersion','productId','brand','model','category','acquiredOn','dataKind','archived','events','createdAt','updatedAt']) && d.schemaVersion == '0.2.0' && d.productId == id && d.brand is string && d.brand.size()>0 && d.brand.size()<=80 && d.model is string && d.model.size()>0 && d.model.size()<=80 && d.category in ['smartphone','packaging','appliance','computer','clothing','furniture','other'] && dateString(d.acquiredOn) && d.dataKind in ['synthetic','self_report'] && d.archived is bool && d.events is list && d.events.size()>0 && d.events.size()<=100 && d.updatedAt == request.time; }
+  match /workspaces/{uid}/products/{id} {
+   allow read: if owner(uid);
+   allow create: if owner(uid) && product(request.resource.data,id) && request.resource.data.archived == false && request.resource.data.createdAt == request.time && request.resource.data.events.size()==1 && event(request.resource.data.events[0]) && request.resource.data.events[0].type=='register' && request.resource.data.events[0].date==request.resource.data.acquiredOn;
+   allow update: if owner(uid) && product(request.resource.data,id) && (
+    (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['archived','updatedAt']) && request.resource.data.archived != resource.data.archived) ||
+    (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['events','updatedAt']) && resource.data.archived == false && resource.data.events[resource.data.events.size()-1].type in ['register','maintain','continued_use'] && request.resource.data.events.size()==resource.data.events.size()+1 && request.resource.data.events == resource.data.events.concat([request.resource.data.events[request.resource.data.events.size()-1]]) && event(request.resource.data.events[request.resource.data.events.size()-1]) && request.resource.data.events[request.resource.data.events.size()-1].type != 'register' && request.resource.data.events[request.resource.data.events.size()-1].date >= resource.data.events[resource.data.events.size()-1].date)
+   );
+   allow delete: if false;
+  }
+ }
+}

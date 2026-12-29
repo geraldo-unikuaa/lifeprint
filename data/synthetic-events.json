@@ -1,6 +1,6 @@
 [
   {
-    "schema_version": "0.1.0",
+    "schema_version": "0.2.0",
     "event_id": "synthetic-event-1",
     "product_id": "synthetic-product-1",
     "brand": "Example Loop",

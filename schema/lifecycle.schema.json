@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:lifeprint:lifecycle:0.1.0",
+  "$id": "urn:lifeprint:lifecycle:0.2.0",
   "title": "LifePrint lifecycle event",
   "type": "object",
   "additionalProperties": false,
@@ -21,7 +21,7 @@
   ],
   "properties": {
     "schema_version": {
-      "const": "0.1.0"
+      "const": "0.2.0"
     },
     "event_id": {
       "type": "string",
@@ -44,7 +44,12 @@
     "category": {
       "enum": [
         "smartphone",
-        "packaging"
+        "packaging",
+        "appliance",
+        "computer",
+        "clothing",
+        "furniture",
+        "other"
       ]
     },
     "event_type": {

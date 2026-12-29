@@ -4,19 +4,22 @@ Every product has a footprint. Its story should be measurable.
 LifePrint is an independent, noncommercial open-science starter project investigating consumer product longevity, repair, reuse and waste. LifePrint is a **provisional name**; trademarks and domains have not been cleared. No affiliation with Tokens4Humanity is implied.
 
 ## Status
-Prototype v0.1. All included product records are **synthetic**, with fictional brands. No real company rankings, production collection, authentication, database, barcode recognition or hosted deployment exists. The demo keeps events in memory and makes no network submissions; refresh clears them.
+Private Firebase test workspace v0.2: **https://lifeprint-unikuaa.web.app/**. The public app shell is hosted on Firebase; records are accessible only to the verified owner account. Firebase email-link sign-in is enabled; Google OAuth provider setup is not complete.
 
-## Run in two minutes
-Requires Python 3.11+ for serving and Node 20+ for tests; no package installation.
+Add products, append repair/continued-use/transfer/disposal events, search/filter, export JSON, and archive/restore records. Choose **real self-report** or **synthetic test** explicitly. No company rankings, validated lifespan statistics, public participant collection, or photo/barcode uploads exist. Real entries are private unreviewed test observations, not research findings. The project uses the no-cost Spark plan; quotas apply.
+
+## Run and test
+Requires Node 20+, Python 3.11+, and Java for Firestore emulator tests.
 
 ```sh
-python3 -m http.server 8000 --directory web --bind 127.0.0.1
-# Open http://localhost:8000
-node --test tests/*.test.mjs
+npm ci
+npm test
+npm run test:rules
 python3 scripts/validate.py
+python3 -m http.server 8000 --directory web --bind 127.0.0.1
 ```
 
-Register a fictional product, record maintenance, continued use, transfer or disposal, and export synthetic canonical events. Demo contribution points are capped and are not evidence validation or environmental impact credits.
+The browser app imports the official pinned Firebase SDK. Local preview connects to the same test Firebase project; sign-in callback URLs should use the deployed host. [Firebase setup, access rules and limits](docs/FIREBASE.md).
 
 ## Research questions
 * How long do products remain functional, supported and actively used?
@@ -33,7 +36,7 @@ A commercial release cadence is not designed lifespan. Keeping a phone for six y
 * [Twenty actionable starter tasks](docs/ROADMAP.md)
 
 ## Architecture and scope
-This dependency-free HTML/CSS/JavaScript demo establishes a portable starting point. The earlier Next.js/PostgreSQL stack remains a future option after collection, consent and hosting requirements are agreed. The schema is Draft 2020-12 JSON Schema; the lightweight Python validator checks project-specific fixture invariants, not the entire JSON Schema specification.
+The app uses HTML/CSS/JavaScript with Firebase Hosting, Authentication and Firestore. The earlier Next.js/PostgreSQL stack remains a future option. The schema is Draft 2020-12 JSON Schema; the lightweight Python validator checks project-specific fixture invariants, not the entire JSON Schema specification.
 
 ## Licensing and governance
 Original code and documentation: Apache-2.0, see LICENSE. Synthetic fixtures: Apache-2.0. No third-party dataset is relicensed here. CC BY 4.0 is a proposed license for future original public research datasets, pending consent and compatibility review. Contributions are reviewed by repository maintainers; methodology decisions, conflicts and corrections must be public. No pay-to-rank sponsorship. See GOVERNANCE.md.

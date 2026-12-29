@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:lifeprint:lifecycle:0.1.0",
+  "title": "LifePrint lifecycle event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "event_id",
+    "product_id",
+    "brand",
+    "model",
+    "category",
+    "event_type",
+    "occurred_on",
+    "acquired_on",
+    "synthetic",
+    "evidence",
+    "review_status",
+    "destination"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "product_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "brand": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "category": {
+      "enum": [
+        "smartphone",
+        "packaging"
+      ]
+    },
+    "event_type": {
+      "enum": [
+        "register",
+        "maintain",
+        "continued_use",
+        "transfer",
+        "dispose"
+      ]
+    },
+    "occurred_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "acquired_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "review_status": {
+      "enum": [
+        "unreviewed",
+        "corroborated",
+        "independently_reviewed",
+        "rejected"
+      ]
+    },
+    "destination": {
+      "enum": [
+        null,
+        "reuse",
+        "recycling_collection",
+        "landfill",
+        "unknown"
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "source_id",
+        "locator",
+        "retrieved_on",
+        "uncertainty"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "synthetic",
+            "self_report",
+            "manufacturer_claim",
+            "independent_measurement"
+          ]
+        },
+        "source_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "retrieved_on": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "uncertainty": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "dispose"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "destination": {
+            "enum": [
+              "reuse",
+              "recycling_collection",
+              "landfill",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "destination": {
+            "const": null
+          }
+        }
+      }
+    }
+  ]
+}

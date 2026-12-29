@@ -1,5 +1,7 @@
 # Privacy and collection gate
-The demo uses synthetic data in memory. It has no analytics, cookies, uploads, account creation or remote persistence. Export contains synthetic events; do not enter personal information. No public real-participant dataset exists.
+The v0.2 app is a private owner-only test environment. Firebase Authentication processes the owner's email and creates an authentication identity; Firestore stores product histories under that identity. Entries are marked synthetic or unreviewed self-report. The public repository and hosted app shell contain no private product records. Authentication uses browser session storage. No app analytics, advertising cookies, photo uploads, or persistent offline database cache is configured. Firebase may process service logs under its own policies.
+
+Private owner testing is authorized for this environment. It does not authorize public research recruitment or publication of records. Archive hides records and is reversible; it does not erase them. Permanent deletion is currently an owner-admin action in the Firebase console. Exports contain private histories and should be kept private.
 
 Before real collection: document data controller, lawful basis, consent purpose, age policy, retention periods, withdrawal/deletion workflow and incident response. Review research ethics and jurisdictional requirements. Provide understandable consent and separate optional evidence uploads from core participation. Do not collect children’s data in the pilot.
 
